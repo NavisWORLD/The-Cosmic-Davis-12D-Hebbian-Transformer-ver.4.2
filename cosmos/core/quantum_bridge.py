@@ -84,7 +84,7 @@ class QuantumEntanglementBridge:
         import traceback
         
         with open("quantum_debug.log", "a") as f:
-            f.write(f"[CONNECT] Attempting connection. Token configured: {bool(self.api_token)}.\\n")
+            f.write(f"[CONNECT] Attempting connection. Token configured: {bool(self.api_token)}.\n")
 
         # If no token is configured, stay in simulation mode and DO NOT
         # attempt dict remote connection. This prevents noisy stack traces
